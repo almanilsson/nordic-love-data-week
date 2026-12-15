@@ -114,12 +114,14 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Karolinska Institutet Data Repository</span>
           <small><b>Org</b> · Karolinska</small>
         </a>
+        <a class="agenda-week__event" href="#event-ai-ready">
+          <time>14:00–15:00</time>
+          <strong>AI-ready data</strong>
+          <span>Enabling collaborations across fields</span>
+          <small><b>Org</b> · SciLifeLab · Uppsala University</small>
+        </a>
       </section>
     </div>
-  </div>
-  <div class="agenda-week__tba">
-    <strong>Dates and times to be announced</strong>
-    <a href="#event-ai-ready">AI-ready data to enable collaborations across fields <small><b>Org</b> · SciLifeLab · Uppsala</small></a>
   </div>
 </section>
 
@@ -393,32 +395,15 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speaker:</strong> Helena Eckerbom, Karolinska Institutet</td>
     </tr>
-  </tbody>
-</table>
-
----
-
-## Dates and times to be announced
-
-<table class="agenda">
-  <thead>
-    <tr>
-      <th>Time (CET)</th>
-      <th>Activity</th>
-      <th>Where to go</th>
-      <th>Event details</th>
-      <th>Organisers/Speakers</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr id="event-ai-ready">
-      <td>To be announced</td>
+      <td>14:00 - 15:00</td>
       <td>AI-ready data to enable collaborations across fields</td>
-      <td>Joining details to be confirmed</td>
+      <td><a href="https://uu-se.zoom.us/j/68077887085">Zoom meeting</a></td>
       <td>
         <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
-        <p><strong>Format:</strong> Webinar<br>
-        <strong>Audience:</strong> Researchers and research support staff.</p>
+        <p><strong>Format:</strong> Webinar/Workshop<br>
+        <strong>Audience:</strong> Researchers, doctoral students and research support staff.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
       </td>
       <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
     </tr>
