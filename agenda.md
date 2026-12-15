@@ -38,6 +38,12 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <strong>Anonymizing research data with Amnesia</strong>
           <small><b>Org</b> · DTU</small>
         </a>
+        <a class="agenda-week__event" href="#event-ai-ready">
+          <time>14:00–15:00</time>
+          <strong>AI-ready data</strong>
+          <span>Enabling collaborations across fields</span>
+          <small><b>Org</b> · SciLifeLab · Uppsala University</small>
+        </a>
       </section>
       <section class="agenda-week__day">
         <a class="agenda-week__day-heading" href="#tuesday-9-february"><span>Tue</span><strong>9 Feb</strong></a>
@@ -114,12 +120,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
           <span>Karolinska Institutet Data Repository</span>
           <small><b>Org</b> · Karolinska</small>
         </a>
-        <a class="agenda-week__event" href="#event-ai-ready">
-          <time>14:00–15:00</time>
-          <strong>AI-ready data</strong>
-          <span>Enabling collaborations across fields</span>
-          <small><b>Org</b> · SciLifeLab · Uppsala University</small>
-        </a>
       </section>
     </div>
   </div>
@@ -176,6 +176,18 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
       </td>
       <td><strong>Speaker:</strong> Dr. Manolis Terrovitis, Research Director at the Information Management Systems Institute (IMSI) of the Athena Research Center and its Data Protection Officer. He specializes in privacy-preserving data publishing, data anonymization and big data management, and leads the development of Amnesia.<br>
         <strong>Organiser:</strong> Jitka Stilund Hansen, DTU</td>
+    </tr>
+    <tr id="event-ai-ready">
+      <td>14:00 - 15:00</td>
+      <td>AI-ready data to enable collaborations across fields</td>
+      <td><a href="https://uu-se.zoom.us/j/68077887085">Zoom meeting</a></td>
+      <td>
+        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
+        <p><strong>Format:</strong> Webinar/Workshop<br>
+        <strong>Audience:</strong> Researchers, doctoral students and research support staff.<br>
+        <strong>Prior knowledge:</strong> None required.</p>
+      </td>
+      <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
     </tr>
   </tbody>
 </table>
@@ -394,18 +406,6 @@ Looking for the previous programme? See the [2026 agenda]({{ site.baseurl }}{% l
         <strong>Audience:</strong> Researchers and doctoral students at Karolinska Institutet.</p>
       </td>
       <td><strong>Speaker:</strong> Helena Eckerbom, Karolinska Institutet</td>
-    </tr>
-    <tr id="event-ai-ready">
-      <td>14:00 - 15:00</td>
-      <td>AI-ready data to enable collaborations across fields</td>
-      <td><a href="https://uu-se.zoom.us/j/68077887085">Zoom meeting</a></td>
-      <td>
-        <p>Modern machine learning methods open up opportunities for new discoveries, especially when researchers collaborate across fields. For example, a biologist may have collected a novel dataset and collaborate with an ML engineer to build new models. In this session, we will focus on AI-ready data – what it means in practice and how to prepare datasets so they can be shared, understood, and reliably used for AI applications.</p>
-        <p><strong>Format:</strong> Webinar/Workshop<br>
-        <strong>Audience:</strong> Researchers, doctoral students and research support staff.<br>
-        <strong>Prior knowledge:</strong> None required.</p>
-      </td>
-      <td><strong>Speaker:</strong> Alma Nilsson (SciLifeLab/Uppsala University)</td>
     </tr>
   </tbody>
 </table>
